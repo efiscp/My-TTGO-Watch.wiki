@@ -24,6 +24,6 @@ Note: I do not own this watch, and therefore, there might be inaccuracies in the
  * Symbol alignment in dot-matrix part if the symbol does not occupy full 5 pixel width (e.g. '.', '?', etc.).
  * Are -1, -2, -11 time zones displayed as ---?
  * What symbols can be displayed in the top right corner? Known ones: 
- ** Hourly time signal (represented by a bell)
- ** Daily alarm (represented by bars)
- ** Secret data area (represented by a key) 
+     * Hourly time signal (represented by a bell)
+     * Daily alarm (represented by bars)
+     * Secret data area (represented by a key) 
